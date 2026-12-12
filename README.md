@@ -50,6 +50,7 @@
 | [Lawnscape AI](https://github.com/TechTronixx/Lawnscape-ai) | Turns site photos into high-fidelity landscape proposals with AI | React · TypeScript · Krea AI | [Demo](https://lawnscape-ai.vercel.app/) |
 | [Formify](https://github.com/TechTronixx/Formify-FormGenerator) | AI-powered form generator that builds forms from a prompt | React · TypeScript · shadcn/ui | — |
 | [Pulse Terminal](https://github.com/TechTronixx/Pulse-Terminal) | Real-time crypto trading terminal with live order-book websockets | JavaScript · WebSocket | [Demo](https://pulse-terminal.vercel.app/) |
+| [DNS Benchmark](https://github.com/TechTronixx/dns-benchmark) | Private, in-browser DoH benchmark that finds the fastest public DNS resolver | TypeScript · Vite · PWA | [Demo](https://dns-benchmark.vercel.app/) |
 | [QuantBoard](https://github.com/TechTronixx/QuantBoard) | Cryptocurrency analysis and technical-indicator dashboard | Python · Streamlit | [Demo](https://quantboard.streamlit.app/) |
 | [Apple Website Replica](https://github.com/TechTronixx/Apple-Website-Replica-Demo) | Pixel-perfect 1:1 replica of the apple.com hero experience | HTML · CSS | [Demo](https://demo1-apple.vercel.app/) |
 | [Custom-modelswitch](https://github.com/TechTronixx/Custom-modelswitch) | Terminal UI to point AI coding tools at a custom gateway | PowerShell | — |
